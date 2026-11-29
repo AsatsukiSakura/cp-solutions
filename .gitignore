@@ -48,3 +48,9 @@ untitled*.cpp
 /XCPC/**/solutions/
 /XCPC/**/tests/
 *.pyc
+
+# 非 cpp 文档与清单
+*.docx
+*.pptx
+*.md
+!README.md
