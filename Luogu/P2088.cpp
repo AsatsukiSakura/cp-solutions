@@ -13,6 +13,7 @@ int main(){
 	cin.tie(nullptr);
 	int k,n;
 	cin>>k>>n;
+	int cnt=0;
 	vector<int>a(n+1);
 	set<int>machine;
 	for(int i=1;i<=n;i++){
